@@ -1,0 +1,47 @@
+@options
+@packages
+-encoding
+'UTF-8'
+-protected
+-source
+'1.8'
+-sourcepath
+'/home/wtc/Documents/github/Ansi-Color-Codes/src/main/java'
+-author
+-bottom
+'Copyright &#169; 2025. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'/home/wtc/Documents/github/Ansi-Color-Codes/target/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'Ansi Utility 1.0.0 API'
+-linkoffline
+'https://docs.oracle.com/javase/8/docs/api' '/home/wtc/Documents/github/Ansi-Color-Codes/target/javadoc-bundle-options'
+-use
+-version
+-windowtitle
+'Ansi Utility 1.0.0 API'
+com.github.SimangaThinkDev
+/home/wtc/Documents/github/Ansi-Color-Codes/src/main/java = 1755148012227
+/home/wtc/Documents/github/Ansi-Color-Codes/target/apidocs/element-list = 1756734714949
+/home/wtc/Documents/github/Ansi-Color-Codes/target/apidocs/search-page.js = 1756734714986
+/home/wtc/Documents/github/Ansi-Color-Codes/target/apidocs/tag-search-index.js = 1756734714970
+/home/wtc/Documents/github/Ansi-Color-Codes/target/apidocs/link.svg = 1756734714985
+/home/wtc/Documents/github/Ansi-Color-Codes/target/apidocs/module-search-index.js = 1756734714970
+/home/wtc/Documents/github/Ansi-Color-Codes/target/apidocs/type-search-index.js = 1756734714970
+/home/wtc/Documents/github/Ansi-Color-Codes/target/apidocs/copy.svg = 1756734714984
+/home/wtc/Documents/github/Ansi-Color-Codes/target/apidocs/package-search-index.js = 1756734714970
+/home/wtc/Documents/github/Ansi-Color-Codes/target/apidocs/script.js = 1756734714984
+/home/wtc/Documents/github/Ansi-Color-Codes/target/apidocs/search.html = 1756734714978
+/home/wtc/Documents/github/Ansi-Color-Codes/target/apidocs/allpackages-index.html = 1756734714970
+/home/wtc/Documents/github/Ansi-Color-Codes/target/apidocs/stylesheet.css = 1756734714984
+/home/wtc/Documents/github/Ansi-Color-Codes/target/apidocs/help-doc.html = 1756734714983
+/home/wtc/Documents/github/Ansi-Color-Codes/target/apidocs/search.js = 1756734714985
+/home/wtc/Documents/github/Ansi-Color-Codes/target/apidocs/index-all.html = 1756734714977
+/home/wtc/Documents/github/Ansi-Color-Codes/target/apidocs/index.html = 1756734714978
+/home/wtc/Documents/github/Ansi-Color-Codes/target/apidocs/allclasses-index.html = 1756734714969
+/home/wtc/Documents/github/Ansi-Color-Codes/target/apidocs/member-search-index.js = 1756734714970
+/home/wtc/Documents/github/Ansi-Color-Codes/target/apidocs/overview-tree.html = 1756734714962

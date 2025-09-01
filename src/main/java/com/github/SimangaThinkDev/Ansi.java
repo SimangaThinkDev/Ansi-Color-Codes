@@ -1,4 +1,4 @@
-package phakwe.si.com.github;
+package com.github.SimangaThinkDev;
 
 /**
  * Utility class for applying ANSI foreground and background colors to strings.
